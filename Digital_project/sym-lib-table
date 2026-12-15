@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Empty_Project_Custom")(type "KiCad")(uri "${KIPRJMOD}/Empty_Project_Custom.kicad_sym")(options "")(descr "Project-local ESP32 30-Pin custom connector symbols with named pins"))
+)

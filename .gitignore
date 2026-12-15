@@ -1,0 +1,18 @@
+# KiCad auto-generated / backup / local files
+Digital_project/.history/
+Digital_project/*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+*-bak
+fp-info-cache
+temp-freerouting.dsn
+*.ses
+*.rar
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+*.tmp

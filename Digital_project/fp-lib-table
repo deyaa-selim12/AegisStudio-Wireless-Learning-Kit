@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Empty_Project")(type "KiCad")(uri "${KIPRJMOD}/Empty_Project.pretty")(options "")(descr "Project-local footprints for Empty_Project (DC-005 barrel jack)"))
+)

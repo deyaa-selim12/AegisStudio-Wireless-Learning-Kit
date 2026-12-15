@@ -1,0 +1,221 @@
+{
+  "board": "C:\\Users\\Deyaa\\OneDrive\\Documents\\ChatGPT\\Kicad\\Empty_Project.kicad_pcb",
+  "timestamp": "2026-11-23T00:13:25",
+  "total_violations": 8,
+  "violation_counts": {
+    "clearance": 2,
+    "silk_over_copper": 2,
+    "extra_footprint": 4
+  },
+  "severity_counts": {
+    "error": 2,
+    "warning": 6,
+    "info": 0
+  },
+  "category_counts": {
+    "violations": 4,
+    "schematic_parity": 4
+  },
+  "violations": [
+    {
+      "type": "clearance",
+      "severity": "error",
+      "category": "violations",
+      "message": "Clearance violation (netclass 'Power' clearance 0.4000 mm; actual 0.3467 mm)",
+      "location": {
+        "x": 67.6375,
+        "y": 72.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Pad 2 [+3V3] of U1 on F.Cu",
+          "uuid": "857ca2fb-3156-4571-aee8-cca7f1011e3e",
+          "pos": {
+            "x": 67.6375,
+            "y": 72.0
+          }
+        },
+        {
+          "description": "Pad 1 [GND] of U1 on F.Cu",
+          "uuid": "9f2fb522-c408-474c-ae5d-455893f35e5f",
+          "pos": {
+            "x": 67.55,
+            "y": 70.5
+          }
+        }
+      ]
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "category": "violations",
+      "message": "Clearance violation (netclass 'Power' clearance 0.4000 mm; actual 0.3467 mm)",
+      "location": {
+        "x": 67.55,
+        "y": 73.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Pad 3 [+5V] of U1 on F.Cu",
+          "uuid": "07f574d4-a35e-44d5-b95a-f416711a167a",
+          "pos": {
+            "x": 67.55,
+            "y": 73.5
+          }
+        },
+        {
+          "description": "Pad 2 [+3V3] of U1 on F.Cu",
+          "uuid": "857ca2fb-3156-4571-aee8-cca7f1011e3e",
+          "pos": {
+            "x": 67.6375,
+            "y": 72.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 55.2,
+        "y": 77.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Rectangle of J6 on F.Silkscreen",
+          "uuid": "d4857a41-ae7b-496e-b7cf-baafc39d1a5b",
+          "pos": {
+            "x": 55.2,
+            "y": 77.5
+          }
+        },
+        {
+          "description": "PTH pad 2 [unconnected-(J6-Pad2)] of J6",
+          "uuid": "233ca552-c1cc-4b54-8c2d-a8355f288e09",
+          "pos": {
+            "x": 51.7,
+            "y": 78.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "category": "violations",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 55.2,
+        "y": 77.5,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Rectangle of J6 on F.Silkscreen",
+          "uuid": "d4857a41-ae7b-496e-b7cf-baafc39d1a5b",
+          "pos": {
+            "x": 55.2,
+            "y": 77.5
+          }
+        },
+        {
+          "description": "PTH pad 1 [+5V] of J6",
+          "uuid": "871e408b-af1a-4966-9b62-de554b24943c",
+          "pos": {
+            "x": 54.55,
+            "y": 73.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "extra_footprint",
+      "severity": "warning",
+      "category": "schematic_parity",
+      "message": "Extra footprint",
+      "location": {
+        "x": 45.0,
+        "y": 60.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Footprint H1",
+          "uuid": "23557114-67db-4d83-94a6-06a8a69ba524",
+          "pos": {
+            "x": 45.0,
+            "y": 60.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "extra_footprint",
+      "severity": "warning",
+      "category": "schematic_parity",
+      "message": "Extra footprint",
+      "location": {
+        "x": 125.0,
+        "y": 130.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Footprint H4",
+          "uuid": "381cf855-2145-4bcd-940d-4774a3f5b3d7",
+          "pos": {
+            "x": 125.0,
+            "y": 130.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "extra_footprint",
+      "severity": "warning",
+      "category": "schematic_parity",
+      "message": "Extra footprint",
+      "location": {
+        "x": 125.0,
+        "y": 60.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Footprint H2",
+          "uuid": "3aa1741b-9759-440e-b808-fd441876563c",
+          "pos": {
+            "x": 125.0,
+            "y": 60.0
+          }
+        }
+      ]
+    },
+    {
+      "type": "extra_footprint",
+      "severity": "warning",
+      "category": "schematic_parity",
+      "message": "Extra footprint",
+      "location": {
+        "x": 45.0,
+        "y": 130.0,
+        "unit": "mm"
+      },
+      "items": [
+        {
+          "description": "Footprint H3",
+          "uuid": "78c714b8-9c74-459a-8859-4e43fb618717",
+          "pos": {
+            "x": 45.0,
+            "y": 130.0
+          }
+        }
+      ]
+    }
+  ]
+}
